@@ -29,5 +29,20 @@ public class LeapYear {
             }
         }
     }
+    
+    /**  Judge whether @param  year is a leap year, return a boolean.*/
+    public static boolean isLeapYear(int year) {
+        if (year % 400 == 0) {
+            return True;
+        }else {
+            if (year % 4 == 0) {
+                if (year % 100 != 0){
+                    return True;
+                }else {
+                    return False;
+                }
+            }
+        }
+    }
 }
 
